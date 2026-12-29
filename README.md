@@ -193,3 +193,102 @@ The Tkinter desktop window displays cascading selection controls, weighted 0–1
 Backend Developer — Python · FastAPI · PostgreSQL · SQL
 Pune, Maharashtra, India
 Email: sumankumar84027@gmail.com
+
+
+## Screenshots
+
+### Code and database
+
+**Display scoring code**
+
+![Display scoring code](screenshots/Screenshot%202026-12-23%20214902.png)
+
+**API GPU display formatting**
+
+![API GPU display formatting](screenshots/Screenshot%202026-12-23%20214912.png)
+
+**Desktop laptop selector**
+
+![Desktop laptop selector](screenshots/Screenshot%202026-12-23%20214918.png)
+
+### Web comparison overview
+
+**Web comparison overview**
+
+![Web comparison overview](screenshots/Screenshot%202026-12-23%20215152.png)
+
+**Web detailed specifications**
+
+![Web detailed specifications](screenshots/Screenshot%202026-12-23%20215201.png)
+
+### Desktop and database views
+
+**Desktop selector event handling**
+
+![Desktop selector event handling](screenshots/Screenshot%202026-12-23%20215242.png)
+
+**Desktop comparison overview**
+
+![Desktop comparison overview](screenshots/Screenshot%202026-12-23%20215536.png)
+
+**PostgreSQL column schema**
+
+![PostgreSQL column schema](screenshots/Screenshot%202026-12-23%20220652.png)
+
+**PostgreSQL laptop records**
+
+![PostgreSQL laptop records](screenshots/Screenshot%202026-12-23%20220744.png)
+
+**PostgreSQL hardware specifications**
+
+![PostgreSQL hardware specifications](screenshots/Screenshot%202026-12-23%20220803.png)
+
+### Desktop usage profiles
+
+**Desktop programming**
+
+![Desktop programming](screenshots/Screenshot%202026-12-24%20233313.png)
+
+**Desktop video editing**
+
+![Desktop video editing](screenshots/Screenshot%202026-12-24%20233329.png)
+
+**Desktop gaming**
+
+![Desktop gaming](screenshots/Screenshot%202026-12-24%20233345.png)
+
+**Desktop travel friendly**
+
+![Desktop travel friendly](screenshots/Screenshot%202026-12-24%20233357.png)
+
+### Web usage profiles
+
+**Web balanced**
+
+![Web balanced](screenshots/Screenshot%202026-12-24%20233503.png)
+
+**Web balanced reversed**
+
+![Web balanced reversed](screenshots/Screenshot%202026-12-24%20234648.png)
+
+**Web programming**
+
+![Web programming](screenshots/Screenshot%202026-12-24%20234828.png)
+
+**Web video editing**
+
+![Web video editing](screenshots/Screenshot%202026-12-24%20234836.png)
+
+**Web study**
+
+![Web study](screenshots/Screenshot%202026-12-24%20234844.png)
+
+**Web gaming**
+
+![Web gaming](screenshots/Screenshot%202026-12-24%20234852.png)
+
+**Web travel friendly**
+
+![Web travel friendly](screenshots/Screenshot%202026-12-24%20234858.png)
+
+
