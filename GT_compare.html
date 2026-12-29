@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laptop Comparison & 0–100 Rating Engine</title>
+  <link rel="stylesheet" href="Compare_Style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>GT Compare</h1>
+      <div id="apiStatus" class="status-pill">Connecting to FastAPI (http://127.0.0.1:8000)...</div>
+    </header>
+
+    <!-- Step-by-Step Selectors -->
+    <div class="selectors">
+      <!-- Laptop 1 -->
+      <div class="card l1">
+        <h2>Laptop 1</h2>
+        <div class="field">
+          <label for="name1">1. Laptop Name:</label>
+          <input id="name1" type="text" placeholder="Type laptop name (e.g. ASUS TUF)..." autocomplete="off" />
+          <div id="sug1" class="suggestions"></div>
+        </div>
+        <div class="field"><label for="cpu1">2. CPU:</label><select id="cpu1" disabled><option value="">Select CPU</option></select></div>
+        <div class="field"><label for="gpu1">3. GPU:</label><select id="gpu1" disabled><option value="">Select GPU</option></select></div>
+        <div class="field"><label for="ram1">4. RAM:</label><select id="ram1" disabled><option value="">Select RAM</option></select></div>
+        <div class="field"><label for="sto1">5. Storage:</label><select id="sto1" disabled><option value="">Select Storage</option></select></div>
+      </div>
+
+      <!-- Laptop 2 -->
+      <div class="card l2">
+        <h2>Laptop 2</h2>
+        <div class="field">
+          <label for="name2">1. Laptop Name:</label>
+          <input id="name2" type="text" placeholder="Type laptop name (e.g. Lenovo LOQ)..." autocomplete="off" />
+          <div id="sug2" class="suggestions"></div>
+        </div>
+        <div class="field"><label for="cpu2">2. CPU:</label><select id="cpu2" disabled><option value="">Select CPU</option></select></div>
+        <div class="field"><label for="gpu2">3. GPU:</label><select id="gpu2" disabled><option value="">Select GPU</option></select></div>
+        <div class="field"><label for="ram2">4. RAM:</label><select id="ram2" disabled><option value="">Select RAM</option></select></div>
+        <div class="field"><label for="sto2">5. Storage:</label><select id="sto2" disabled><option value="">Select Storage</option></select></div>
+      </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="actions">
+      <button class="btn-compare" onclick="compareLaptops()">Compare Laptops</button>
+      <button class="btn-reset" onclick="resetAll()">Reset</button>
+    </div>
+
+    <!-- Overall Score Banner -->
+    <div class="banner">
+      <div>
+        <div id="l1Title" class="muted">Laptop 1</div>
+        <div id="l1Score" class="score-num l1-color">-- / 100</div>
+      </div>
+      <div id="winnerBox" class="muted">Select both laptops above<br>and click Compare</div>
+      <div>
+        <div id="l2Title" class="muted">Laptop 2</div>
+        <div id="l2Score" class="score-num l2-color">-- / 100</div>
+      </div>
+    </div>
+    <!--Main Score banner-->
+<div class="usage-selector">
+  <label for="primary-usage">Primary Usage:</label>
+  <select id="primary-usage">
+    <option value="balanced" selected>Balanced</option>
+    <option value="programming">Programming</option>
+    <option value="video_editing">Video Editing</option>
+    <option value="study">Study</option>
+    <option value="gaming">Gaming</option>
+    <option value="travel_friendly">Travel Friendly</option>
+  </select>
+</div>
+    <!-- Category Breakdown -->
+    <div class="card category-card">
+      <div class="section-title">Category Breakdown (0 – 100)</div>
+      <div id="categoryBars"></div>
+    </div>
+
+    <!-- Detailed Specs Table -->
+    <div class="card">
+      <div class="section-title">Detailed Specifications Comparison</div>
+      <table>
+        <thead>
+          <tr>
+            <th class="spec-column">Specification</th>
+            <th id="th1" class="laptop-column">Laptop 1</th>
+            <th id="th2" class="laptop-column">Laptop 2</th>
+          </tr>
+        </thead>
+        <tbody id="specBody">
+          <tr><td colspan="3" class="muted empty-state">No laptops compared yet.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="Compare_logic.js" defer></script>
+</body>
+</html>
+
